@@ -11,13 +11,13 @@
 
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "jellyfin-vue";
-  version = "0.3.1-unstable-2026-11-21";
+  version = "0.3.1-unstable-2026-12-02";
 
   src = fetchFromGitHub {
     owner = "jellyfin";
     repo = "jellyfin-vue";
-    rev = "a3e4bd5afd26d6a050b6e57d94a3a117ae0188a8";
-    hash = "sha256-J8z5NAv81tsGQggU0kx3zcUYWQZjCjamXf2Hs6adihQ=";
+    rev = "112c143f91b7c65c2d9425e4d3292cd46bb458f9";
+    hash = "sha256-b9+jddauiS2dqbvx5LSNDdfqDGYaO4pnHzntEOX35DU=";
   };
 
   pnpmDeps = fetchPnpmDeps {
