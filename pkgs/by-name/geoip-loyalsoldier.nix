@@ -6,11 +6,11 @@
 }:
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "geoip-loyalsoldier";
-  version = "202612100020";
+  version = "202612111518";
 
   src = fetchurl {
     url = "https://github.com/Loyalsoldier/geoip/releases/download/${finalAttrs.version}/Country.mmdb";
-    hash = "sha256-UH2pv2OW6fiEWL+M0dh7+6m8NMEOUAle2C5G9JO7CVo=";
+    hash = "sha256-wD3OdwMbJK4/4aocIgbO34y7vQtWMAL26D9x1yqFhKo=";
   };
 
   dontUnpack = true;
