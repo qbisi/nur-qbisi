@@ -16,8 +16,8 @@ stdenvNoCC.mkDerivation (finalAttrs: {
   src = fetchFromGitHub {
     owner = "jellyfin";
     repo = "jellyfin-vue";
-    rev = "89cd57fdbad21e9652156e93dc94096f0adad253";
-    hash = "sha256-wF4Zzy4zePCJPcc5L32uaPR7uXgN3q22rm0LqXXpQ38=";
+    rev = "5fe2707e2bbb8d16ddebae17557e569a22c54353";
+    hash = "sha256-L24EkPd9MZ4h3At1GSHBbGt69wgvoEFlJATB659UTIk=";
   };
 
   pnpmDeps = fetchPnpmDeps {
